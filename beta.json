@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.0.0-rootfs.tar.gz",
-  "sha256": "ec6b5c58293ab8bdd19f88ffa3091f8701161961f92a6dea43fd51258b907e57",
-  "notes": "f0b2 取消/无人接听挂断结束通话视频模式；非常规收包 hex 日志"
+  "sha256": "352b9118572f5355911ac35f3b7955ca6b4781b4766ca00ac87e8d1d589caf9f",
+  "notes": "去掉监视启动后的 f0a3(72B)（避免门口机停推流）；f0b2 取消/挂断结束通话视频模式；非常规收包 hex 日志"
 }
