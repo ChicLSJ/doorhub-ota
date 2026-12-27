@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.0.0-rootfs.tar.gz",
-  "sha256": "1663b8b7c0f74b1b63d6a1c488469f2e914baec9235bef10f9ccf8e5e68ea973",
+  "sha256": "44c702efd385b5ed675d44c38cdf30ca952db3a98b2e9b0977ab0590f22e2964",
   "notes": "视频槽位泄漏修复+呼叫通话视频模式+f0b1握手试验"
 }
