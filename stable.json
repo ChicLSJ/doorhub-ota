@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.0.0-rootfs.tar.gz",
-  "sha256": "3b35c80be95d286b6cab59969bf7b8df915644bbff51ddac06a0cc0d11f7ea7a",
-  "notes": "对齐原版自动开门时间计划(schedule)+免打扰(dnd_schedule)；时间计划用本地时区(/etc/TZ)；含 auto_unlock/auto_hangup、旧 IPTV 清理、一楼162大IDR修复"
+  "sha256": "91c73c308387b0f29b21bb5368bbcda2f9b9021b56486402d6928410383e5e65",
+  "notes": "实现 HomeKit/HAP 1.1（门铃+门锁，端口51826，配网码 031-45-154）；含 auto_unlock/schedule/dnd_schedule、IPTV 清理、162 大 IDR 修复"
 }
