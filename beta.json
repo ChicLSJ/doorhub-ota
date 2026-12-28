@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.0.0-rootfs.tar.gz",
-  "sha256": "3970692b9e7416bf7aa32c38d7da1e4aa083c75ceecca87e1b0c151bc63019ed",
-  "notes": "清理旧 IPTV 残留（iptv_up/iptv zone/rtp2httpd → fw4 zone doorhub）；修复一楼162大IDR无画面（MAX_AU 256KB）；auto_hangup 内置自动挂断、unlock/bye 实装"
+  "sha256": "74e5dc45971d53512bb9957588b9397a53f464dc7a829a5f8bc6c4760ba23f7d",
+  "notes": "实现固件内置自动开门 auto_unlock（-1/0/1-9 秒 + 白名单，开门后按 auto_hangup 自动挂断）；清理旧 IPTV 残留；修复一楼162大IDR无画面（MAX_AU 256KB）"
 }
