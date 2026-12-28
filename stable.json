@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.1.0-rootfs.tar.gz",
-  "sha256": "cbf4f4ce0f3fd11783fe97e567a03b545cfb5cecb87f64be464af3d910724722",
-  "notes": "v1.1.0: HomeKit 摄像头直播（RTP/SRTP）+ RTCP SR + /resource JPEG 抓图（h264bsd 解码）、LuCI 摄像头门口机/复位，HomeKit 可按需在插件界面启用（默认关闭）"
+  "version": "1.2.0",
+  "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.2.0-rootfs.tar.gz",
+  "sha256": "c56f320f3d21f15685a7bda6a5e637ef3b60fcf9df74d62a1ae6a7d632224d2f",
+  "notes": "v1.2.0: RTSP 8554 直播、通话录像回放 /playback、8090 /snapshot 抓图、电梯召梯/许可+auto_elev、米家1-4键动作、HA /config 字段补齐(soc_temp/stream/playback)、修复 FU-A 分片"
 }
