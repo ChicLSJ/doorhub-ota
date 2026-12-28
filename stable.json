@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.0.0-rootfs.tar.gz",
-  "sha256": "fbb84e8a111c59c0bed0bb9f2d33e0d182b33fb276f63f92724ffaf3b54e4b10",
-  "notes": "bye 补全 doorlink 序列（f0b2→f0b1/f0b3 握手→f0b2）；开锁 2×f0a0；HA 开锁后延迟 3s 再 bye"
+  "sha256": "4322a98185612e9413023e2e03fc8a1cacccc1c0610b88d120026cf434b7afd8",
+  "notes": "固件内置 auto_hangup 自动挂断：开门成功后延时 N 秒 bye（对齐原版 doorlink 本地自动化）；HA 自动化不再需要 delay+bye"
 }
