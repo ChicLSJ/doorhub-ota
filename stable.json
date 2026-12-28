@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.2.0-rootfs.tar.gz",
-  "sha256": "c56f320f3d21f15685a7bda6a5e637ef3b60fcf9df74d62a1ae6a7d632224d2f",
-  "notes": "v1.2.0: RTSP 8554 直播、通话录像回放 /playback、8090 /snapshot 抓图、电梯召梯/许可+auto_elev、米家1-4键动作、HA /config 字段补齐(soc_temp/stream/playback)、修复 FU-A 分片"
+  "version": "1.3.0",
+  "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.3.0-rootfs.tar.gz",
+  "sha256": "c9aadcfc4469d0d9b2d328f56b6f38b5673f1491bb028eea4e72c2a011f84a9d",
+  "notes": "v1.3.0: 巴法云 Bemfa（订阅/发布+微信推送）、HomeKit 温度传感器/按钮配件/门铃 MotionDetected、RTCP RR 解析+relay 重定向"
 }
