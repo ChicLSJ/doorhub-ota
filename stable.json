@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.3.0-rootfs.tar.gz",
-  "sha256": "c9aadcfc4469d0d9b2d328f56b6f38b5673f1491bb028eea4e72c2a011f84a9d",
-  "notes": "v1.3.0: 巴法云 Bemfa（订阅/发布+微信推送）、HomeKit 温度传感器/按钮配件/门铃 MotionDetected、RTCP RR 解析+relay 重定向"
+  "version": "1.4.0",
+  "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.4.0-rootfs.tar.gz",
+  "sha256": "7e1617fbcf67820cd77c2c1c7a5044a7136c039add5dd57feaa870e5c7e01e58",
+  "notes": "v1.4.0: HomeKit 每门口机独立配件(门锁+门铃+摄像头)+细粒度配置/X-HM 配网 URI/多摄像头、事件通知补齐(unlock/bye/appoint/permit/add_station/update/diagnosis)、自动 OTA 检查/自动升级、MJPEG 视频输出(video_format=mjpeg, 8554 HTTP)"
 }
