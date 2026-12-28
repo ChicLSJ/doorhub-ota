@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.0.0-rootfs.tar.gz",
-  "sha256": "91c73c308387b0f29b21bb5368bbcda2f9b9021b56486402d6928410383e5e65",
-  "notes": "实现 HomeKit/HAP 1.1（门铃+门锁，端口51826，配网码 031-45-154）；含 auto_unlock/schedule/dnd_schedule、IPTV 清理、162 大 IDR 修复"
+  "version": "1.1.0",
+  "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.1.0-rootfs.tar.gz",
+  "sha256": "cbf4f4ce0f3fd11783fe97e567a03b545cfb5cecb87f64be464af3d910724722",
+  "notes": "v1.1.0: HomeKit 摄像头直播（RTP/SRTP）+ RTCP SR + /resource JPEG 抓图（h264bsd 解码）、LuCI 摄像头门口机/复位，HomeKit 可按需在插件界面启用（默认关闭）"
 }
