@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.0.0-rootfs.tar.gz",
-  "sha256": "4322a98185612e9413023e2e03fc8a1cacccc1c0610b88d120026cf434b7afd8",
-  "notes": "固件内置 auto_hangup 自动挂断：开门成功后延时 N 秒 bye（对齐原版 doorlink 本地自动化）；HA 自动化不再需要 delay+bye"
+  "sha256": "1c2c3e9dd750b2c4c00e7cb6612022a14f6c97b2c1e21bab361523b42b81db3f",
+  "notes": "修复一楼162无画面：IDR AU 81-105KB 超出64KB缓冲被丢弃，AU/TS/PES 缓冲扩到256KB；含 auto_hangup 内置自动挂断、unlock/bye 实装"
 }
