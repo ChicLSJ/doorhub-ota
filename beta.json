@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.4.0-rootfs.tar.gz",
-  "sha256": "7e1617fbcf67820cd77c2c1c7a5044a7136c039add5dd57feaa870e5c7e01e58",
-  "notes": "v1.4.0: HomeKit 每门口机独立配件(门锁+门铃+摄像头)+细粒度配置/X-HM 配网 URI/多摄像头、事件通知补齐(unlock/bye/appoint/permit/add_station/update/diagnosis)、自动 OTA 检查/自动升级、MJPEG 视频输出(video_format=mjpeg, 8554 HTTP)"
+  "version": "1.4.1",
+  "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.4.1-rootfs.tar.gz",
+  "sha256": "ea3f918482c1e0930765392a9bffda0f2560d76993c53e41ccbde879c7418c98",
+  "notes": "v1.4.1: 监视流 PTS 时间戳归一化（连续 90kHz 时间轴，修复 HA stream Timestamp discontinuity 导致的摄像头短暂无画面/抓图 500）"
 }
