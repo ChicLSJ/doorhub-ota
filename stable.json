@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.4.1-rootfs.tar.gz",
-  "sha256": "ea3f918482c1e0930765392a9bffda0f2560d76993c53e41ccbde879c7418c98",
-  "notes": "v1.4.1: 监视流 PTS 时间戳归一化（连续 90kHz 时间轴，修复 HA stream Timestamp discontinuity 导致的摄像头短暂无画面/抓图 500）"
+  "version": "1.4.2",
+  "url": "https://raw.githubusercontent.com/ChicLSJ/doorhub-ota/main/packages/doorhub-1.4.2-rootfs.tar.gz",
+  "sha256": "ab2b53e1b0091da19070d53d85a9c838130d9c49786e9f7dc442ac69da3d6d58",
+  "notes": "v1.4.2: 开门/挂断目标严格校验(不再串门, 失败回502)、通知脚本不阻塞主循环、8090 /snap/<ip> 异步抓图、HA 集成 1.0.3 修复 camera_proxy 500、通知附图随机路径+破缓存"
 }
